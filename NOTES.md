@@ -1,3 +1,3 @@
 ## O que mudou
 
-- Claude Code (MCP) continua respondendo com a janela escondida
+- Restore do SQL Server com um .bak deste computador
