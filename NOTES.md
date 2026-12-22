@@ -1,3 +1,3 @@
 ## O que mudou
 
-- Restore do SQL Server com um .bak deste computador
+- Abrir backup do SQL Server (.bak) sem servidor
