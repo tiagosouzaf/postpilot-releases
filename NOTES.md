@@ -1,3 +1,3 @@
 ## O que mudou
 
-- Copiar um backup aberto (.bak) para outro servidor
+- Habilitar Arquivo > Abrir > Backup do SQL Server (.bak)
