@@ -1,3 +1,3 @@
 ## O que mudou
 
-- Abrir backup do SQL Server (.bak) sem servidor
+- Copiar um backup aberto (.bak) para outro servidor
